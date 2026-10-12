@@ -1,0 +1,226 @@
+{
+  "schema": "final_revision_code_release_v1",
+  "release_date": "2026-10-12",
+  "manuscript_source_label": "Manuscript_V2_最小修改_整词标红.docx",
+  "manuscript_sha256": "4082c27caebfd07011f3da4a8a13a646e9d7fa6367c87006ffad9cd0cbd594ad",
+  "scope": [
+    "Fig. 2",
+    "Fig. 3",
+    "Appendix E, Figs. E1/E2",
+    "Appendix F, Figs. F1/F2"
+  ],
+  "data_policy": "Existing original-release data and figures unchanged; no new numerical arrays uploaded.",
+  "files": [
+    {
+      "path": "code/appendix_e/configs/calibration.csv",
+      "sha256": "ab1476ec8da8ac151122035f4366ce49a818b33fb8c890bf1bf5d1c4a0647324",
+      "bytes": 137
+    },
+    {
+      "path": "code/appendix_e/configs/e1_cases.json",
+      "sha256": "90fc164967ad8e4d4408fa27237c8395f092200e9544f4172479321501b205db",
+      "bytes": 1389
+    },
+    {
+      "path": "code/appendix_e/configs/e2_cases.json",
+      "sha256": "15f2479e4df4061be3522380abfe925aff584bfcab1eba2dd1c457dbf7a0cb12",
+      "bytes": 1136
+    },
+    {
+      "path": "code/appendix_e/plot_spectra.py",
+      "sha256": "d0eb67b8b580e889f45309b625bcce706304b022fb3350d210bb5d4ba5164d48",
+      "bytes": 14577
+    },
+    {
+      "path": "code/appendix_e/README.md",
+      "sha256": "96516a717a7a3810d06d48898ba85a3d4b7654a1dd412ef93ec33669d08eb4b3",
+      "bytes": 4402
+    },
+    {
+      "path": "code/appendix_e/run_fig_e1.py",
+      "sha256": "bda936776a041e29f23748a725a6248bcb51a53bf98c4cb77f027c14b8400110",
+      "bytes": 3383
+    },
+    {
+      "path": "code/appendix_e/run_fig_e2.py",
+      "sha256": "10a7019e8c4a9da9907b5ff666c680526539df88d60ce5aef4521d61ef472086",
+      "bytes": 6336
+    },
+    {
+      "path": "code/appendix_e/solver.py",
+      "sha256": "ac921fbc5326aa9671368426b9056b9e26d0b0d8cff99309e265075360a69e47",
+      "bytes": 31833
+    },
+    {
+      "path": "code/appendix_e/source_map.json",
+      "sha256": "a7608c3db77c972eb94dc65f034ab3339923325ed09bfb66806b638f30091735",
+      "bytes": 5973
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_finite_T2000fs_ph48.json",
+      "sha256": "55823c5cbfea2cb66d3828247a138263372faed6208daf7e4fa062c7941a28a0",
+      "bytes": 1146
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_finite_T500fs_refined.json",
+      "sha256": "0ebacb8febfa6bbb59e599dc023458e88b348e8c6d87fc705277ea6fab433275",
+      "bytes": 1341
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_maintained_Tmax_ph48.json",
+      "sha256": "7527416c3c4189ec90054f7ad126a0dc05225a0b5b966856d204d3f825b24aae",
+      "bytes": 1203
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_off_L8192_reference_20261011.json",
+      "sha256": "faa20699c9a750976f7aa46793679e51c335d4e65aea70f1e96755a9fdec8987",
+      "bytes": 1418
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_T500fs_g030_ph128.json",
+      "sha256": "7a219e121416c675e1ff9cac2ab660d1b2023796ef69cd487336627dee5a9274",
+      "bytes": 1474
+    },
+    {
+      "path": "code/appendix_f/configs/Fig3c_T500fs_g060_ph256.json",
+      "sha256": "cfe5eacf601428068044a0d81ad1b8ffaf67363739d0a1a8e9d7bf41bbeb6d00",
+      "bytes": 1537
+    },
+    {
+      "path": "code/appendix_f/joint_solver.py",
+      "sha256": "2374e511523e0c3dd056ac024d5b667c50c89222bb605bf0fd1042d365763bf1",
+      "bytes": 27841
+    },
+    {
+      "path": "code/appendix_f/off_reference.py",
+      "sha256": "6b3e5f148d3f76ceabe4d3b108e34d9362b9af7e9830ec9a017dc6aba88fa61a",
+      "bytes": 8714
+    },
+    {
+      "path": "code/appendix_f/plot_fig_f1.py",
+      "sha256": "1ea3ca81a7f7548e8089e671815034d1e13ea3b2d613724cd8234acc66118b35",
+      "bytes": 22194
+    },
+    {
+      "path": "code/appendix_f/plot_fig_f2.py",
+      "sha256": "6b9a6a65f6a9d0f63d34572bcde1553778831d77ebd3bab2179d2f5fffaf4b45",
+      "bytes": 10954
+    },
+    {
+      "path": "code/appendix_f/README.md",
+      "sha256": "50f227f1ec0bc3b907455a6f9250fe4a820e2135800ca7f41f17aeaa72a2387b",
+      "bytes": 3464
+    },
+    {
+      "path": "code/appendix_f/result_io.py",
+      "sha256": "00fe55130c34173a2dd8c140adea5cb6c37791d547a40a726ba043ec967b4d70",
+      "bytes": 3656
+    },
+    {
+      "path": "code/appendix_f/run_off_reference.py",
+      "sha256": "4a14c0998b7b66842a12a77872ac6ab4096fe2c8b92aba2278b991cff7ecd627",
+      "bytes": 5570
+    },
+    {
+      "path": "code/appendix_f/source_map.json",
+      "sha256": "96ed74044391b920f90bcf445ddc6af89a53e781bda849d005c6b819ee30d32e",
+      "bytes": 6281
+    },
+    {
+      "path": "code/common/aps_figure_style.py",
+      "sha256": "339e7254b3d4b7cf31fbc29b626622a91bf07421f89dafc7f9804daf57fd56e1",
+      "bytes": 3149
+    },
+    {
+      "path": "code/fig2/diagram_geometry.json",
+      "sha256": "5732b380b5d71c64d9445a02d86650798b585bb3ad0745fadc79030b089e8d48",
+      "bytes": 30780
+    },
+    {
+      "path": "code/fig2/export_native.mjs",
+      "sha256": "5e0d61abee02da5f41af5eb85254b9ed7fd256fc6148c067f90e7b6890b8b99e",
+      "bytes": 10714
+    },
+    {
+      "path": "code/fig2/plot_fig2.py",
+      "sha256": "185a7c362d5163250a7d144df23d9c9fe4a1b89aac2e8139b0b1b3480c3f92ea",
+      "bytes": 7152
+    },
+    {
+      "path": "code/fig2/README.md",
+      "sha256": "2ee3915795e2636e04d5ef5dc4155c30c135dac0dd4726baddb4dfb53862ee88",
+      "bytes": 1061
+    },
+    {
+      "path": "code/fig2/source_map.json",
+      "sha256": "66f448bb4246100628fd6cc0733170e915b689774da269011a6c20eedc237abd",
+      "bytes": 1473
+    },
+    {
+      "path": "code/fig3/model.py",
+      "sha256": "7e286448c0a326449b6fba9395aa475aaf34f9414a404bc5aee09fd8cfae2455",
+      "bytes": 900
+    },
+    {
+      "path": "code/fig3/native_odd_sixth.cpp",
+      "sha256": "759d192073186d4bc295b7b50863a0548bbf525e54e9c4f34e127f1d861e8dfc",
+      "bytes": 5223
+    },
+    {
+      "path": "code/fig3/odd_sixth_backend.py",
+      "sha256": "bfcfad424dcced73fa8b7c1059983e979339e35a24ca266f357ebd630a787c90",
+      "bytes": 11990
+    },
+    {
+      "path": "code/fig3/parameters.json",
+      "sha256": "3576f3698c121036a2e23cc4f5ef4bf82df389770c79d94eb5b8022285b35acb",
+      "bytes": 2010
+    },
+    {
+      "path": "code/fig3/plot.py",
+      "sha256": "2b06ac4dedf2989b36f3f90e23cf17c2df5f88cba299e43528d516e7d4b76f7d",
+      "bytes": 42418
+    },
+    {
+      "path": "code/fig3/README.md",
+      "sha256": "da99dbb58be7870c6062276c134ca6bf1f27bbfa259d623525ca7ea6caf00488",
+      "bytes": 2643
+    },
+    {
+      "path": "code/fig3/run.py",
+      "sha256": "58945ae3af74c3e17fedc8023810ad4de6315ec3dab6dd91fc4b3cf26b824f8a",
+      "bytes": 6013
+    },
+    {
+      "path": "code/fig3/source_map.json",
+      "sha256": "b63c98e52a5c315091af6c6181b88311889a7dd4258b5fffcd1b4c235bf189c0",
+      "bytes": 4321
+    }
+  ],
+  "root_files": [
+    {
+      "path": "README.md",
+      "sha256": "632ff51815432dd6ae21825963d06dd93de7bad0a34863cbbcc34aa2e44b2c84"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "02b1e1542f92fe9fdf14448fd5a06064042d36004ca50f192daa7c64c1fbedca"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "54295d9d62f6bb00eef2f9ad1d21830f4648c4fdc185816a88c9c2510bd8d997"
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "96b11828c83d4105e4637ec701389a7478da009540908f3f0aced1bdf54d04f8"
+    }
+  ],
+  "validation": {
+    "python_syntax_and_json": "passed",
+    "entry_point_help": "passed",
+    "small_cpu_algebra_checks": "passed; no new production calculation",
+    "fig3_and_e1_e2_f1_f2_redraws": "pixel-identical to final source PNGs in the validation environment",
+    "fig2": "latest momentum-label geometry exact; saved potential unchanged; portable exporter visually checked",
+    "native_fig3_operator": "source retained unchanged; native recompilation not tested on this Windows host"
+  }
+}

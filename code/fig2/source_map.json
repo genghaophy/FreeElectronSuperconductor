@@ -1,0 +1,29 @@
+{
+  "figure": "Final revised Fig. 2 including direct momentum labels",
+  "sources": [
+    {
+      "published_file": "diagram_geometry.json",
+      "source_path": "revision_figures_20261012_Fig2_momentum_labels/build/Fig2_momentum_labels.geometry.json",
+      "source_sha256": "5732b380b5d71c64d9445a02d86650798b585bb3ad0745fadc79030b089e8d48",
+      "release_sha256": "5732b380b5d71c64d9445a02d86650798b585bb3ad0745fadc79030b089e8d48"
+    },
+    {
+      "published_file": "export_native.mjs",
+      "source_path": "revision_figures_20261012_Fig2_momentum_labels/src/build_fig2_labels.mjs",
+      "source_sha256": "a05ecff5dfc0f0fc1186a13e941b0a98a5e481c317a5558fc56dc222387b5e69",
+      "release_sha256": "5e0d61abee02da5f41af5eb85254b9ed7fd256fc6148c067f90e7b6890b8b99e"
+    },
+    {
+      "published_file": "plot_fig2.py",
+      "source_path": "revision_figures_20261010/fig2b_saved_data_review/src/plot_saved_fig2b.py",
+      "source_sha256": "3226af293c7aa94a57df74a26ca87d977cfdee2e736053265aa163b8098803ef",
+      "release_sha256": "185a7c362d5163250a7d144df23d9c9fe4a1b89aac2e8139b0b1b3480c3f92ea"
+    }
+  ],
+  "adaptations": [
+    "Public paths and CLI inputs replace private workspace dependencies.",
+    "Portable Matplotlib/SVG export uses the exact final diagram geometry.",
+    "Legacy wrong-axis audit rendering and document-generation tools are omitted.",
+    "Potential arrays are unchanged; plotting uses V_pair.T for both heatmap and zero contour."
+  ]
+}

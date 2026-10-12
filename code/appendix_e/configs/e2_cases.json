@@ -1,0 +1,58 @@
+[
+  {
+    "name": "static_delta5_dx05_n64",
+    "delta_eV": 0.005,
+    "background": "static_slit",
+    "dx_nm": 0.5,
+    "photon_max": 64,
+    "bands": 96
+  },
+  {
+    "name": "static_delta2_dx05_n128",
+    "delta_eV": 0.002,
+    "background": "static_slit",
+    "dx_nm": 0.5,
+    "photon_max": 128,
+    "bands": 144
+  },
+  {
+    "name": "static_delta2_dx1_n128",
+    "delta_eV": 0.002,
+    "background": "static_slit",
+    "dx_nm": 1.0,
+    "photon_max": 128,
+    "bands": 144
+  },
+  {
+    "name": "static_delta5_dx1_n48",
+    "delta_eV": 0.005,
+    "background": "static_slit",
+    "dx_nm": 1.0,
+    "photon_max": 48,
+    "bands": 96
+  },
+  {
+    "name": "static_delta2_dx1_n96",
+    "delta_eV": 0.002,
+    "background": "static_slit",
+    "dx_nm": 1.0,
+    "photon_max": 96,
+    "bands": 96
+  },
+  {
+    "name": "screened_delta2_dx1_n96",
+    "delta_eV": 0.002,
+    "background": "screened_original",
+    "dx_nm": 1.0,
+    "photon_max": 96,
+    "bands": 96
+  },
+  {
+    "name": "screened_delta2_dx05_n128",
+    "delta_eV": 0.002,
+    "background": "screened_original",
+    "dx_nm": 0.5,
+    "photon_max": 128,
+    "bands": 64
+  }
+]

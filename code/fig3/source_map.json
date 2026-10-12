@@ -1,0 +1,66 @@
+{
+  "authoritative_figure": "Final kappa=0.1 nm^-1 a-g calculation and approved final render",
+  "sources": {
+    "model.py": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/reference/strong_dynamics.py",
+      "source_sha256": "c38b1d6905d0e6aebe313bae3ebc566f3d9810252d4ef5e0bd9361e960fc5ccb",
+      "release_sha256": "7e286448c0a326449b6fba9395aa475aaf34f9414a404bc5aee09fd8cfae2455",
+      "adaptation": "Retain only constants and the unchanged Chebyshev coefficient routine used by the final effective-model solver; omit unused joint-state protocols."
+    },
+    "run.py": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/src/run_all_panels.py",
+      "source_sha256": "905c7936a49ace7648bc9164a6638f337f990f0b364f199911014a6027c56c44",
+      "release_sha256": "58945ae3af74c3e17fedc8023810ad4de6315ec3dab6dd91fc4b3cf26b824f8a",
+      "adaptation": "Portable model import, CLI output path, overwrite guard; unchanged odd-sector propagation, potential coefficient -2*g**2/delta0, and saved observables."
+    },
+    "odd_sixth_backend.py": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/src/odd_sixth_backend.py",
+      "source_sha256": "f6339894d4b6e10f977ff339578f1608bd9889417fa3b99bff4d07dc5f75050a",
+      "release_sha256": "bfcfad424dcced73fa8b7c1059983e979339e35a24ca266f357ebd630a787c90",
+      "adaptation": "Replace legacy reference-module import with local model.py; native and NumPy self-tests unchanged."
+    },
+    "native_odd_sixth.cpp": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/src/native_odd_sixth.cpp",
+      "source_sha256": "759d192073186d4bc295b7b50863a0548bbf525e54e9c4f34e127f1d861e8dfc",
+      "release_sha256": "759d192073186d4bc295b7b50863a0548bbf525e54e9c4f34e127f1d861e8dfc",
+      "adaptation": "Unchanged sixth-order odd-reflection C++/OpenMP operator."
+    },
+    "parameters.json": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/configs/all_panels.json",
+      "source_sha256": "8cbd6c77841ab60a61e81cebedddd393a0487bd365cb1679e353b9d2768af04d",
+      "release_sha256": "3576f3698c121036a2e23cc4f5ef4bf82df389770c79d94eb5b8022285b35acb",
+      "adaptation": "Keep the unchanged final numerical parameters (all kappa=0.1 nm^-1, dx=0.125 nm, T=9.1 ps); omit old notebook-cell and source-audit bookkeeping."
+    },
+    "plot.py": {
+      "source": "revision_calculations_20261009_triplet_fig3_kappa01/src/plot_fig3_all_panels.py",
+      "source_sha256": "99bc1c6084e9414ca8791004ee4e0fe2d511fff6f73c209560837355c568499f",
+      "release_sha256": "2b06ac4dedf2989b36f3f90e23cf17c2df5f88cba299e43528d516e7d4b76f7d",
+      "adaptation": "Final main-figure drawing, density reconstruction and small self-tests retained. Add direct compact-input CLI so the final plot no longer depends on archived replot manifests. Repository-relative output and common-style path; preserve explicit approved figure settings, no physics changes."
+    }
+  },
+  "manuscript_display": {
+    "embedded_sha256": "400e42456c2169a11a0ed18d074cbb7826db7aaafcc066a5914223eefe38d0ff",
+    "embedded_pixels": [
+      1063,
+      1417
+    ],
+    "embedded_dpi": 150,
+    "origin": "User Manuscript_revised_V2.docx retained by merge; lower-resolution Office PNG.",
+    "final_scientific_source_sha256": "5ae0ef7c357c51be44f7fadc3415b1359a8547968c655a3219a9867971b37cea",
+    "final_scientific_source_pixels": [
+      4251,
+      5669
+    ],
+    "visual_comparison": "All a-g panels, potential coefficient, density ridges and ordered-position curves match on direct inspection; PNG encodings and resolution differ."
+  },
+  "large_calculations_run_during_release": false,
+  "validation": {
+    "cli_help": "PASS for run.py and plot.py",
+    "odd_numpy_independent_test": "PASS; maximum sparse-exponential L2 error 4.60e-15",
+    "density_reconstruction_test": "PASS; electron-number integral error 4.44e-16",
+    "canvas_test": "PASS; text within final main and panel canvases",
+    "saved_data_redraw": "PASS; same-environment 150-dpi PNG pixel-identical to unchanged original final plot source (mean absolute difference 0)",
+    "native_source": "Unchanged; no C++ compiler available on this Windows host, so release did not recompile the native library",
+    "new_physical_propagation": false
+  }
+}

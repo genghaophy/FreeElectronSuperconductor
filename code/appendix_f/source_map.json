@@ -1,0 +1,89 @@
+{
+  "scope": "Final Appendix F1 and F2 code only; no data copied",
+  "files": [
+    {
+      "file": "joint_solver.py",
+      "source": "revision_calculations_20261011_R1C5_g060_500fs/src/full_spatial_joint_gscan.py",
+      "source_sha256": "736688fda7a909f6abf242c3bc9128e8447e93c1d6a0897db6944041104fd1fa",
+      "adaptation": "Unchanged Hamiltonian, propagation and diagnostics; public default output directory and CLI help only.",
+      "release_sha256": "2374e511523e0c3dd056ac024d5b667c50c89222bb605bf0fd1042d365763bf1"
+    },
+    {
+      "file": "off_reference.py",
+      "source": "revision_calculations_20261010_R1C5_finite_nearfield/src/off_relative_reference_20261011.py",
+      "source_sha256": "4a181f225fcd178a993a4a8403f043637b0c3f40581f29b24b862b63ec7416b0",
+      "adaptation": "Same exact invariant-vacuum reduction. Default is the final 8192-nm configuration. Dense self-test uses the latest packaged joint_solver; optional unpublished trace check removed. Unused full raw-density export removed; final production no-light export is run_off_reference.py.",
+      "release_sha256": "6b3e5f148d3f76ceabe4d3b108e34d9362b9af7e9830ec9a017dc6aba88fa61a"
+    },
+    {
+      "file": "run_off_reference.py",
+      "source": "revision_calculations_20261010_R1C5_finite_nearfield/src/off_largebox_view_20261011.py",
+      "source_sha256": "4aafbfcebc53ff6f1e1f90574b980e6b933e819f8937616e09affc527deb1cc3",
+      "adaptation": "Final large-box no-light control and probability-conserving 1-nm view output unchanged; public CLI output override and small self-test added.",
+      "release_sha256": "4a14c0998b7b66842a12a77872ac6ab4096fe2c8b92aba2278b991cff7ecd627"
+    },
+    {
+      "file": "configs/Fig3c_finite_T500fs_refined.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_finite_T500fs_refined.json",
+      "source_sha256": "b852938cf0436ef777fc07900dcae4c624f6616b670d39c642d6ac1b97beccc4",
+      "adaptation": "All physical and numerical parameter values retained. Removed obsolete workspace provenance paths; public engine name updated.",
+      "release_sha256": "0ebacb8febfa6bbb59e599dc023458e88b348e8c6d87fc705277ea6fab433275"
+    },
+    {
+      "file": "configs/Fig3c_finite_T2000fs_ph48.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_finite_T2000fs_ph48.json",
+      "source_sha256": "09074a50eefe2a0a4e37524cfa78544c9be7690351ba597b1e966edf5ca9dc15",
+      "adaptation": "All physical and numerical parameter values retained. Removed obsolete workspace provenance paths; public engine name updated.",
+      "release_sha256": "55823c5cbfea2cb66d3828247a138263372faed6208daf7e4fa062c7941a28a0"
+    },
+    {
+      "file": "configs/Fig3c_maintained_Tmax_ph48.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_maintained_Tmax_ph48.json",
+      "source_sha256": "7b08e32e27769342fd9e99a6f822fe601ef5dab7630391c739e4e3f69b544b47",
+      "adaptation": "All physical and numerical parameter values retained. Removed obsolete workspace provenance paths; public engine name updated.",
+      "release_sha256": "7527416c3c4189ec90054f7ad126a0dc05225a0b5b966856d204d3f825b24aae"
+    },
+    {
+      "file": "configs/Fig3c_T500fs_g030_ph128.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_T500fs_g030_ph128.json",
+      "source_sha256": "8307edd61ebd330a87b184f2343597724ab1c2828450ff34817d980b6ad3147d",
+      "adaptation": "All physical and numerical parameter values retained. Removed obsolete workspace provenance paths; public engine name updated.",
+      "release_sha256": "7a219e121416c675e1ff9cac2ab660d1b2023796ef69cd487336627dee5a9274"
+    },
+    {
+      "file": "configs/Fig3c_T500fs_g060_ph256.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_T500fs_g060_ph256.json",
+      "source_sha256": "0aceb74a07e02db33fea4c6ea42a058dd72268fdebcf94db62b37ff1efaac897",
+      "adaptation": "All physical and numerical parameter values retained. Removed obsolete workspace provenance paths; public engine name updated.",
+      "release_sha256": "cfe5eacf601428068044a0d81ad1b8ffaf67363739d0a1a8e9d7bf41bbeb6d00"
+    },
+    {
+      "file": "configs/Fig3c_off_L8192_reference_20261011.json",
+      "source": "code-4-reply/FiniteNearfield/configs/Fig3c_off_vacuum_post5ps_control.json",
+      "source_sha256": "910ddf93460e23e56c27cd83401364b07613d9dff697a28aa0d02e7823b1582f",
+      "adaptation": "Final configuration assembled exactly from off_reference.default_config plus run_off_reference large-box overrides; no new physical parameter choice.",
+      "release_sha256": "faa20699c9a750976f7aa46793679e51c335d4e65aea70f1e96755a9fdec8987"
+    },
+    {
+      "file": "result_io.py",
+      "source": "revision_calculations_20261011_R1C5_g060_500fs/src/plot_g060_comparison.py",
+      "source_sha256": "d578f23a8c0a99bd1beeb63b098e8e0e585b612e10610e50d079f7f3fb693169",
+      "adaptation": "Extracted unchanged 1-nm folding, shape/mass and hash checks; direct per-case report loading and CLI data roots replace copying and unpublished bundle metadata.",
+      "release_sha256": "00fe55130c34173a2dd8c140adea5cb6c37791d547a40a726ba043ec967b4d70"
+    },
+    {
+      "file": "plot_fig_f1.py",
+      "source": "revision_calculations_20261011_R1C5_g060_500fs/src/plot_g060_comparison.py",
+      "source_sha256": "d578f23a8c0a99bd1beeb63b098e8e0e585b612e10610e50d079f7f3fb693169",
+      "adaptation": "Approved F1 panel geometry, curves, binning, diagnostics and display-window selection retained. Direct result_io inputs replace staged baseline; CLI output and data roots, packaged common style.",
+      "release_sha256": "1ea3ca81a7f7548e8089e671815034d1e13ea3b2d613724cd8234acc66118b35"
+    },
+    {
+      "file": "plot_fig_f2.py",
+      "source": "revision_figures_20261011_R1C5_comparison/src/plot_comparison.py",
+      "source_sha256": "000bdc58a92be8ff5b15998deac7c948ba976ea6e2e86a70030d39f37dfe4096",
+      "adaptation": "Preserved final F2 six-panel density and moment plotting. Direct completed per-case reports replace unpublished bundle/summary/manifest; removed earlier 5-fs and 500-fs refinement audit unrelated to final F2; CLI data/output roots and packaged common style.",
+      "release_sha256": "6b9a6a65f6a9d0f63d34572bcde1553778831d77ebd3bab2179d2f5fffaf4b45"
+    }
+  ]
+}

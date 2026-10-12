@@ -1,0 +1,111 @@
+{
+  "schema": "final_appendix_e_source_map_v1",
+  "source_root": "Original revision workspace; paths are relative for provenance only and are not runtime dependencies.",
+  "release_scope": "Final Figs. E1/E2 and numerical controls explicitly cited in Appendix E. No archived numerical arrays, trial plots, failed jobs or previous code versions.",
+  "files": {
+    "solver.py": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261007/stage5/src/spectral_gap_diagnostics.py",
+          "sha256": "fb63309940f6cbf89a7a2787a0634a0c62dab7107241045187702956a13188f6"
+        },
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/src/appendix_e_solver.py",
+          "sha256": "fb63309940f6cbf89a7a2787a0634a0c62dab7107241045187702956a13188f6"
+        }
+      ],
+      "adaptation": "One identical spectral core retained; repository-relative output default and CLI help examples adapted. All physics/eigensolver/localization/enclosure functions AST-identical.",
+      "release_sha256": "ac921fbc5326aa9671368426b9056b9e26d0b0d8cff99309e265075360a69e47"
+    },
+    "run_fig_e1.py": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261007/stage5/src/historical_v4_c_spectrum.py",
+          "sha256": "0a45a5b6ba52d4ed6b1d1eb636497e3cca24a48db11b3440a40b1b94d4f96783"
+        }
+      ],
+      "adaptation": "Portable explicit E1 entry and configuration; same kappa=.01, rC=.1 and production search parameters; cited grid/cutoff controls selectable. Source metadata updated to final Appendix E scope.",
+      "release_sha256": "bda936776a041e29f23748a725a6248bcb51a53bf98c4cb77f027c14b8400110"
+    },
+    "run_fig_e2.py": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/src/run_calibrated_spectrum.py",
+          "sha256": "29d6532aed1e466dbcd85fb5f6dc81b4b8388fc063bb85df37885d37b8494928"
+        }
+      ],
+      "adaptation": "Import shared solver; repository-relative input/output paths; final Fig. E2 is default; --all selects final and cited-control points. Calibration and electrostatic functions retained; optional result metadata paths renamed.",
+      "release_sha256": "10a7019e8c4a9da9907b5ff666c680526539df88d60ce5aef4521d61ef472086"
+    },
+    "plot_spectra.py": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_figures_20261010_appendix_e_all_states/src/plot_all_computed_states.py",
+          "sha256": "ff6af487d1a055200dd4f94041c4de35d5408aee12819cbae4905456beec24f7"
+        }
+      ],
+      "adaptation": "CLI inputs/output paths and shared repository style path; PDF-preview dependency made optional. Same final geometry, density normalization, target-state selection and deduplication.",
+      "release_sha256": "d0eb67b8b580e889f45309b625bcce706304b022fb3350d210bb5d4ba5164d48"
+    },
+    "configs/e1_cases.json": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261007/stage5/results/spectral_gap_historical_V4_c_dx00625.json",
+          "sha256": "3685e8d8cf52eae10f328f93d6d95bcb87bdc866288e666a4f9075923c82515f"
+        },
+        {
+          "workspace_relative_path": "revision_calculations_20261007/stage5/results/spectral_gap_historical_V4_c_dx0125.json",
+          "sha256": "6339216d433539c316ff28ed30a4b3de1d5138f9e4c471544b5fb0037b9623fa"
+        },
+        {
+          "workspace_relative_path": "revision_calculations_20261007/stage5/results/spectral_gap_historical_V4_c_dx00625_ph20.json",
+          "sha256": "61e38d8b64c485bafb1f2b837fef936fd3b153aa98a50ceeac78590b7a3549d1"
+        }
+      ],
+      "adaptation": "Only declared input parameters and numerical search settings extracted; no eigenvalues, states or result arrays included.",
+      "release_sha256": "90fc164967ad8e4d4408fa27237c8395f092200e9544f4172479321501b205db"
+    },
+    "configs/e2_cases.json": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/configs/refine_cases.json",
+          "sha256": "0a7c0fa8189a985a516ae7cc1d7f4820dd71f183e5c8a7a5ddeefc8c90974698"
+        },
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/configs/cases.json",
+          "sha256": "25137446dd7375a8f213e4ee35e8cc9fd2499118c752a69624bb8cddf0547957"
+        },
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/configs/screened_refine.json",
+          "sha256": "c05ec0890f0404a5413a0253c9d3d68a3f6c90e316240e0e7b1a2a6c9f82fff0"
+        }
+      ],
+      "adaptation": "Consolidated final figure and Appendix E cited controls; excluded unused static_delta100_dx1_n24.",
+      "release_sha256": "15f2479e4df4061be3522380abfe925aff584bfcab1eba2dd1c457dbf7a0cb12"
+    },
+    "configs/calibration.csv": {
+      "sources": [
+        {
+          "workspace_relative_path": "revision_calculations_20261010_R1C3_nonperturbative_spectrum/configs/profile_families.csv",
+          "sha256": "d9981fa9d6b1c6558b995001767bbcc12d0c6891a15112d83cd8a33c171191ff"
+        }
+      ],
+      "adaptation": "Retained only the s=852nm row and four calibration/profile input fields consumed by the final E2 calculation; values unchanged.",
+      "release_sha256": "ab1476ec8da8ac151122035f4366ce49a818b33fb8c890bf1bf5d1c4a0647324"
+    }
+  },
+  "validation": {
+    "date": "2026-10-12",
+    "python": "3.13.5",
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0",
+    "all_four_cli_help": "PASS",
+    "small_matrix_and_E2_calibration_kernel_self_test": "PASS",
+    "solver_physics_functions_AST_identical": true,
+    "existing_final_E1_PNG_pixel_identical": true,
+    "existing_final_E2_PNG_pixel_identical": true,
+    "new_production_eigensolves": false,
+    "data_copied_into_release": false
+  }
+}

@@ -1,0 +1,1820 @@
+{
+  "canvas_source_pixels": [
+    6260,
+    2695
+  ],
+  "slide_cm": [
+    13.697384777321782,
+    5.896877777777778
+  ],
+  "source_to_css_px": 0.0826991106275874,
+  "objects": [
+    {
+      "id": "classical-background",
+      "type": "rect",
+      "x": 598,
+      "y": 410,
+      "w": 1026,
+      "h": 1796,
+      "fill": "#f2f6f9"
+    },
+    {
+      "id": "quantum-background",
+      "type": "rect",
+      "x": 1640,
+      "y": 410,
+      "w": 1026,
+      "h": 1796,
+      "fill": "#f2f6f9"
+    },
+    {
+      "id": "PINEM-momentum-axis",
+      "type": "path",
+      "points": [
+        [
+          427,
+          381
+        ],
+        [
+          483,
+          498
+        ],
+        [
+          439,
+          463
+        ],
+        [
+          418,
+          2261
+        ],
+        [
+          396,
+          2261
+        ],
+        [
+          412,
+          463
+        ],
+        [
+          370,
+          492
+        ]
+      ],
+      "fill": "#000000",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "panel-a",
+      "type": "text",
+      "txt": "a",
+      "x": 148,
+      "y": 67,
+      "w": 170,
+      "h": 270,
+      "fontSize": 250,
+      "font": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "panel-b",
+      "type": "text",
+      "txt": "b",
+      "x": 2740,
+      "y": 67,
+      "w": 180,
+      "h": 270,
+      "fontSize": 250,
+      "font": "Arial",
+      "bold": true,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "PINEM-axis-label",
+      "type": "text",
+      "txt": "PINEM Synthetic Lattice",
+      "x": -640,
+      "y": 1143,
+      "w": 1800,
+      "h": 190,
+      "fontSize": 144,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 270
+    },
+    {
+      "id": "classical-label",
+      "type": "text",
+      "txt": "Classical regime",
+      "x": 623,
+      "y": 2225,
+      "w": 1020,
+      "h": 165,
+      "fontSize": 129,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "quantum-label",
+      "type": "text",
+      "txt": "Quantum regime",
+      "x": 1660,
+      "y": 2229,
+      "w": 1010,
+      "h": 165,
+      "fontSize": 129,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "classical-momentum-level-0",
+      "type": "path",
+      "points": [
+        [
+          835,
+          796
+        ],
+        [
+          1442,
+          796
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-occupied-electron-0",
+      "type": "ellipse",
+      "x": 1078,
+      "y": 751,
+      "w": 96,
+      "h": 96,
+      "fill": "#4472c4",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-momentum-level-1",
+      "type": "path",
+      "points": [
+        [
+          835,
+          1127
+        ],
+        [
+          1442,
+          1127
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-unoccupied-state-1",
+      "type": "ellipse",
+      "x": 1079,
+      "y": 1082,
+      "w": 94,
+      "h": 94,
+      "fill": "#e2edf7",
+      "lineFill": "#a8c1e4",
+      "lineWidth": 6,
+      "lineStyle": "dashed"
+    },
+    {
+      "id": "classical-momentum-level-2",
+      "type": "path",
+      "points": [
+        [
+          835,
+          1453
+        ],
+        [
+          1442,
+          1453
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-unoccupied-state-2",
+      "type": "ellipse",
+      "x": 1079,
+      "y": 1408,
+      "w": 94,
+      "h": 94,
+      "fill": "#e2edf7",
+      "lineFill": "#a8c1e4",
+      "lineWidth": 6,
+      "lineStyle": "dashed"
+    },
+    {
+      "id": "classical-momentum-level-3",
+      "type": "path",
+      "points": [
+        [
+          835,
+          1824
+        ],
+        [
+          1442,
+          1824
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-occupied-electron-3",
+      "type": "ellipse",
+      "x": 1078,
+      "y": 1779,
+      "w": 96,
+      "h": 96,
+      "fill": "#4472c4",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-ladder-continuation-0",
+      "type": "ellipse",
+      "x": 1113,
+      "y": 493,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-ladder-continuation-1",
+      "type": "ellipse",
+      "x": 1113,
+      "y": 591,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-ladder-continuation-2",
+      "type": "ellipse",
+      "x": 1113,
+      "y": 2003,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-ladder-continuation-3",
+      "type": "ellipse",
+      "x": 1113,
+      "y": 2101,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-momentum-level-0",
+      "type": "path",
+      "points": [
+        [
+          1872,
+          793
+        ],
+        [
+          2478,
+          793
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "quantum-occupied-electron-0",
+      "type": "ellipse",
+      "x": 2127,
+      "y": 748,
+      "w": 96,
+      "h": 96,
+      "fill": "#4472c4",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-momentum-level-1",
+      "type": "path",
+      "points": [
+        [
+          1872,
+          1123
+        ],
+        [
+          2478,
+          1123
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "quantum-unoccupied-state-1",
+      "type": "ellipse",
+      "x": 2128,
+      "y": 1078,
+      "w": 94,
+      "h": 94,
+      "fill": "#e2edf7",
+      "lineFill": "#a8c1e4",
+      "lineWidth": 6,
+      "lineStyle": "dashed"
+    },
+    {
+      "id": "quantum-momentum-level-2",
+      "type": "path",
+      "points": [
+        [
+          1872,
+          1448
+        ],
+        [
+          2478,
+          1448
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "quantum-unoccupied-state-2",
+      "type": "ellipse",
+      "x": 2128,
+      "y": 1403,
+      "w": 94,
+      "h": 94,
+      "fill": "#e2edf7",
+      "lineFill": "#a8c1e4",
+      "lineWidth": 6,
+      "lineStyle": "dashed"
+    },
+    {
+      "id": "quantum-momentum-level-3",
+      "type": "path",
+      "points": [
+        [
+          1872,
+          1816
+        ],
+        [
+          2478,
+          1816
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#bdcee8",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "quantum-occupied-electron-3",
+      "type": "ellipse",
+      "x": 2127,
+      "y": 1771,
+      "w": 96,
+      "h": 96,
+      "fill": "#4472c4",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-ladder-continuation-0",
+      "type": "ellipse",
+      "x": 2162,
+      "y": 493,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-ladder-continuation-1",
+      "type": "ellipse",
+      "x": 2162,
+      "y": 591,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-ladder-continuation-2",
+      "type": "ellipse",
+      "x": 2162,
+      "y": 1998,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "quantum-ladder-continuation-3",
+      "type": "ellipse",
+      "x": 2162,
+      "y": 2096,
+      "w": 26,
+      "h": 26,
+      "fill": "#8eaadc",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid"
+    },
+    {
+      "id": "classical-absorption-arrow",
+      "type": "path",
+      "points": [
+        [
+          1126,
+          891
+        ],
+        [
+          1157,
+          955
+        ],
+        [
+          1137,
+          955
+        ],
+        [
+          1137,
+          1032
+        ],
+        [
+          1115,
+          1032
+        ],
+        [
+          1115,
+          955
+        ],
+        [
+          1095,
+          955
+        ]
+      ],
+      "fill": {
+        "type": "gradient",
+        "gradientKind": "linear",
+        "angleDeg": 90,
+        "stops": [
+          {
+            "offset": 0,
+            "color": "#a8c1e4"
+          },
+          {
+            "offset": 100000,
+            "color": "#e2edf7"
+          }
+        ]
+      },
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "classical-emission-arrow",
+      "type": "path",
+      "points": [
+        [
+          1115,
+          1573
+        ],
+        [
+          1137,
+          1573
+        ],
+        [
+          1137,
+          1646
+        ],
+        [
+          1157,
+          1646
+        ],
+        [
+          1126,
+          1710
+        ],
+        [
+          1095,
+          1646
+        ],
+        [
+          1115,
+          1646
+        ]
+      ],
+      "fill": {
+        "type": "gradient",
+        "gradientKind": "linear",
+        "angleDeg": 90,
+        "stops": [
+          {
+            "offset": 0,
+            "color": "#e2edf7"
+          },
+          {
+            "offset": 100000,
+            "color": "#a8c1e4"
+          }
+        ]
+      },
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "quantum-absorption-arrow",
+      "type": "path",
+      "points": [
+        [
+          2175,
+          882
+        ],
+        [
+          2206,
+          946
+        ],
+        [
+          2186,
+          946
+        ],
+        [
+          2186,
+          1024
+        ],
+        [
+          2164,
+          1024
+        ],
+        [
+          2164,
+          946
+        ],
+        [
+          2144,
+          946
+        ]
+      ],
+      "fill": {
+        "type": "gradient",
+        "gradientKind": "linear",
+        "angleDeg": 90,
+        "stops": [
+          {
+            "offset": 0,
+            "color": "#a8c1e4"
+          },
+          {
+            "offset": 100000,
+            "color": "#e2edf7"
+          }
+        ]
+      },
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "quantum-emission-arrow",
+      "type": "path",
+      "points": [
+        [
+          2164,
+          1573
+        ],
+        [
+          2186,
+          1573
+        ],
+        [
+          2186,
+          1646
+        ],
+        [
+          2206,
+          1646
+        ],
+        [
+          2175,
+          1710
+        ],
+        [
+          2144,
+          1646
+        ],
+        [
+          2164,
+          1646
+        ]
+      ],
+      "fill": {
+        "type": "gradient",
+        "gradientKind": "linear",
+        "angleDeg": 90,
+        "stops": [
+          {
+            "offset": 0,
+            "color": "#e2edf7"
+          },
+          {
+            "offset": 100000,
+            "color": "#a8c1e4"
+          }
+        ]
+      },
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "classical-absorbed-photon",
+      "type": "path",
+      "points": [
+        [
+          735,
+          979
+        ],
+        [
+          739,
+          979
+        ],
+        [
+          743,
+          979
+        ],
+        [
+          747,
+          979
+        ],
+        [
+          751,
+          979
+        ],
+        [
+          755,
+          979
+        ],
+        [
+          759,
+          979
+        ],
+        [
+          763,
+          979
+        ],
+        [
+          767,
+          979
+        ],
+        [
+          771,
+          979
+        ],
+        [
+          775,
+          979
+        ],
+        [
+          779,
+          979
+        ],
+        [
+          783,
+          971.9853454447517
+        ],
+        [
+          787,
+          963.1847834382381
+        ],
+        [
+          791,
+          955.665476220844
+        ],
+        [
+          795,
+          950.0365933442806
+        ],
+        [
+          799,
+          946.7541534229517
+        ],
+        [
+          803,
+          946.0840802178616
+        ],
+        [
+          807,
+          948.0806590750078
+        ],
+        [
+          811,
+          952.5821390494962
+        ],
+        [
+          815,
+          959.2238370051256
+        ],
+        [
+          819,
+          967.4676820732298
+        ],
+        [
+          823,
+          976.6458069544253
+        ],
+        [
+          827,
+          986.0146545552482
+        ],
+        [
+          831,
+          994.8152165617619
+        ],
+        [
+          835,
+          1002.334523779156
+        ],
+        [
+          839,
+          1007.9634066557194
+        ],
+        [
+          843,
+          1011.2458465770483
+        ],
+        [
+          847,
+          1011.9159197821384
+        ],
+        [
+          851,
+          1009.9193409249922
+        ],
+        [
+          855,
+          1005.417860950504
+        ],
+        [
+          859,
+          998.7761629948744
+        ],
+        [
+          863,
+          990.5323179267702
+        ],
+        [
+          867,
+          981.3541930455747
+        ],
+        [
+          871,
+          971.9853454447517
+        ],
+        [
+          875,
+          963.1847834382381
+        ],
+        [
+          879,
+          955.665476220844
+        ],
+        [
+          883,
+          950.0365933442806
+        ],
+        [
+          887,
+          946.7541534229517
+        ],
+        [
+          891,
+          946.0840802178616
+        ],
+        [
+          895,
+          948.0806590750078
+        ],
+        [
+          899,
+          952.582139049496
+        ],
+        [
+          903,
+          959.2238370051256
+        ],
+        [
+          907,
+          967.4676820732298
+        ],
+        [
+          911,
+          976.6458069544253
+        ],
+        [
+          915,
+          986.0146545552483
+        ],
+        [
+          919,
+          994.8152165617619
+        ],
+        [
+          923,
+          1002.334523779156
+        ],
+        [
+          927,
+          1007.9634066557194
+        ],
+        [
+          931,
+          1011.2458465770483
+        ],
+        [
+          935,
+          1011.9159197821384
+        ],
+        [
+          939,
+          1009.9193409249922
+        ],
+        [
+          943,
+          1005.417860950504
+        ],
+        [
+          947,
+          998.7761629948744
+        ],
+        [
+          951,
+          990.5323179267702
+        ],
+        [
+          955,
+          981.3541930455747
+        ],
+        [
+          959,
+          979
+        ],
+        [
+          963,
+          979
+        ],
+        [
+          967,
+          979
+        ],
+        [
+          971,
+          979
+        ],
+        [
+          975,
+          979
+        ],
+        [
+          979,
+          979
+        ],
+        [
+          983,
+          979
+        ],
+        [
+          987,
+          979
+        ],
+        [
+          991,
+          979
+        ],
+        [
+          995,
+          979
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#c00000",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-absorbed-photon-arrowhead",
+      "type": "path",
+      "points": [
+        [
+          1022,
+          979
+        ],
+        [
+          993,
+          965
+        ],
+        [
+          993,
+          993
+        ]
+      ],
+      "fill": "#c00000",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "classical-emitted-photon",
+      "type": "path",
+      "points": [
+        [
+          1018,
+          1651
+        ],
+        [
+          1014,
+          1651
+        ],
+        [
+          1010,
+          1651
+        ],
+        [
+          1006,
+          1651
+        ],
+        [
+          1002,
+          1651
+        ],
+        [
+          998,
+          1651
+        ],
+        [
+          994,
+          1651
+        ],
+        [
+          990,
+          1651
+        ],
+        [
+          986,
+          1651
+        ],
+        [
+          982,
+          1651
+        ],
+        [
+          978,
+          1651
+        ],
+        [
+          974,
+          1651
+        ],
+        [
+          970,
+          1643.9853454447518
+        ],
+        [
+          966,
+          1635.1847834382381
+        ],
+        [
+          962,
+          1627.6654762208439
+        ],
+        [
+          958,
+          1622.0365933442806
+        ],
+        [
+          954,
+          1618.7541534229517
+        ],
+        [
+          950,
+          1618.0840802178616
+        ],
+        [
+          946,
+          1620.0806590750078
+        ],
+        [
+          942,
+          1624.5821390494962
+        ],
+        [
+          938,
+          1631.2238370051255
+        ],
+        [
+          934,
+          1639.4676820732298
+        ],
+        [
+          930,
+          1648.6458069544253
+        ],
+        [
+          926,
+          1658.0146545552482
+        ],
+        [
+          922,
+          1666.8152165617619
+        ],
+        [
+          918,
+          1674.3345237791561
+        ],
+        [
+          914,
+          1679.9634066557194
+        ],
+        [
+          910,
+          1683.2458465770483
+        ],
+        [
+          906,
+          1683.9159197821384
+        ],
+        [
+          902,
+          1681.9193409249922
+        ],
+        [
+          898,
+          1677.4178609505038
+        ],
+        [
+          894,
+          1670.7761629948745
+        ],
+        [
+          890,
+          1662.5323179267702
+        ],
+        [
+          886,
+          1653.3541930455747
+        ],
+        [
+          882,
+          1643.9853454447518
+        ],
+        [
+          878,
+          1635.1847834382381
+        ],
+        [
+          874,
+          1627.6654762208439
+        ],
+        [
+          870,
+          1622.0365933442806
+        ],
+        [
+          866,
+          1618.7541534229517
+        ],
+        [
+          862,
+          1618.0840802178616
+        ],
+        [
+          858,
+          1620.0806590750078
+        ],
+        [
+          854,
+          1624.5821390494962
+        ],
+        [
+          850,
+          1631.2238370051255
+        ],
+        [
+          846,
+          1639.4676820732298
+        ],
+        [
+          842,
+          1648.6458069544253
+        ],
+        [
+          838,
+          1658.0146545552482
+        ],
+        [
+          834,
+          1666.8152165617619
+        ],
+        [
+          830,
+          1674.3345237791561
+        ],
+        [
+          826,
+          1679.9634066557194
+        ],
+        [
+          822,
+          1683.2458465770483
+        ],
+        [
+          818,
+          1683.9159197821384
+        ],
+        [
+          814,
+          1681.9193409249922
+        ],
+        [
+          810,
+          1677.4178609505038
+        ],
+        [
+          806,
+          1670.7761629948745
+        ],
+        [
+          802,
+          1662.5323179267702
+        ],
+        [
+          798,
+          1653.3541930455747
+        ],
+        [
+          794,
+          1651
+        ],
+        [
+          790,
+          1651
+        ],
+        [
+          786,
+          1651
+        ],
+        [
+          782,
+          1651
+        ],
+        [
+          778,
+          1651
+        ],
+        [
+          774,
+          1651
+        ],
+        [
+          770,
+          1651
+        ],
+        [
+          766,
+          1651
+        ],
+        [
+          762,
+          1651
+        ],
+        [
+          758,
+          1651
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#c00000",
+      "lineWidth": 9,
+      "lineStyle": "solid",
+      "close": false
+    },
+    {
+      "id": "classical-emitted-photon-arrowhead",
+      "type": "path",
+      "points": [
+        [
+          731,
+          1651
+        ],
+        [
+          760,
+          1637
+        ],
+        [
+          760,
+          1665
+        ]
+      ],
+      "fill": "#c00000",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "quantum-absorbed-photon",
+      "type": "path",
+      "points": [
+        [
+          1797,
+          1028
+        ],
+        [
+          1838,
+          1011
+        ],
+        [
+          1848,
+          960
+        ],
+        [
+          1871,
+          975
+        ],
+        [
+          1905,
+          1001
+        ],
+        [
+          1923,
+          983
+        ],
+        [
+          1934,
+          925
+        ],
+        [
+          1962,
+          942
+        ],
+        [
+          1996,
+          972
+        ],
+        [
+          2013,
+          952
+        ],
+        [
+          2020,
+          912
+        ],
+        [
+          2067,
+          890
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#c00000",
+      "lineWidth": 9,
+      "lineStyle": "dotted",
+      "close": false
+    },
+    {
+      "id": "quantum-absorbed-photon-arrowhead",
+      "type": "path",
+      "points": [
+        [
+          2072,
+          882
+        ],
+        [
+          2040,
+          882
+        ],
+        [
+          2055,
+          909
+        ]
+      ],
+      "fill": "#c00000",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "quantum-virtual-photon-middle",
+      "type": "path",
+      "points": [
+        [
+          1773,
+          1430
+        ],
+        [
+          1770,
+          1391
+        ],
+        [
+          1727,
+          1378
+        ],
+        [
+          1787,
+          1341
+        ],
+        [
+          1730,
+          1324
+        ],
+        [
+          1728,
+          1307
+        ],
+        [
+          1792,
+          1270
+        ],
+        [
+          1750,
+          1241
+        ],
+        [
+          1760,
+          1200
+        ],
+        [
+          1754,
+          1170
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#d98d8d",
+      "lineWidth": 9,
+      "lineStyle": "dotted",
+      "close": false
+    },
+    {
+      "id": "quantum-virtual-photon-middle-arrowhead",
+      "type": "path",
+      "points": [
+        [
+          1754,
+          1135
+        ],
+        [
+          1741,
+          1163
+        ],
+        [
+          1768,
+          1163
+        ]
+      ],
+      "fill": "#d98d8d",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "quantum-emitted-photon",
+      "type": "path",
+      "points": [
+        [
+          2074,
+          1667
+        ],
+        [
+          2033,
+          1648
+        ],
+        [
+          2014,
+          1658
+        ],
+        [
+          1990,
+          1616
+        ],
+        [
+          1978,
+          1620
+        ],
+        [
+          1929,
+          1660
+        ],
+        [
+          1925,
+          1590
+        ],
+        [
+          1892,
+          1597
+        ],
+        [
+          1855,
+          1620
+        ],
+        [
+          1853,
+          1546
+        ],
+        [
+          1801,
+          1557
+        ]
+      ],
+      "fill": "none",
+      "lineFill": "#e8c3c3",
+      "lineWidth": 9,
+      "lineStyle": "dotted",
+      "close": false
+    },
+    {
+      "id": "quantum-emitted-photon-arrowhead",
+      "type": "path",
+      "points": [
+        [
+          1795,
+          1559
+        ],
+        [
+          1826,
+          1561
+        ],
+        [
+          1812,
+          1587
+        ]
+      ],
+      "fill": "#e8c3c3",
+      "lineFill": "none",
+      "lineWidth": 0,
+      "lineStyle": "solid",
+      "close": true
+    },
+    {
+      "id": "classical-upper-e",
+      "type": "text",
+      "txt": "e",
+      "x": 882,
+      "y": 609,
+      "w": 96,
+      "h": 190,
+      "fontSize": 165,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "classical-upper-charge",
+      "type": "text",
+      "txt": "−",
+      "x": 972,
+      "y": 619,
+      "w": 100,
+      "h": 135,
+      "fontSize": 110,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "classical-lower-e",
+      "type": "text",
+      "txt": "e",
+      "x": 815,
+      "y": 1804,
+      "w": 96,
+      "h": 190,
+      "fontSize": 165,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "classical-lower-charge",
+      "type": "text",
+      "txt": "−",
+      "x": 905,
+      "y": 1814,
+      "w": 100,
+      "h": 135,
+      "fontSize": 110,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "quantum-upper-e",
+      "type": "text",
+      "txt": "e",
+      "x": 2312,
+      "y": 604,
+      "w": 96,
+      "h": 190,
+      "fontSize": 165,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "quantum-upper-charge",
+      "type": "text",
+      "txt": "−",
+      "x": 2402,
+      "y": 614,
+      "w": 100,
+      "h": 135,
+      "fontSize": 110,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "quantum-lower-e",
+      "type": "text",
+      "txt": "e",
+      "x": 2290,
+      "y": 1610,
+      "w": 96,
+      "h": 190,
+      "fontSize": 165,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "quantum-lower-charge",
+      "type": "text",
+      "txt": "−",
+      "x": 2380,
+      "y": 1620,
+      "w": 100,
+      "h": 135,
+      "fontSize": 110,
+      "font": "Arial",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "single-bottom-state",
+      "type": "text",
+      "txt": "k",
+      "x": 1220,
+      "y": 1683,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "single-second-state",
+      "type": "text",
+      "txt": "k+q",
+      "x": 1220,
+      "y": 1312,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "single-second-L",
+      "type": "text",
+      "txt": "L",
+      "x": 1407,
+      "y": 1377,
+      "w": 72,
+      "h": 100,
+      "fontSize": 80,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "single-third-state",
+      "type": "text",
+      "txt": "k+2q",
+      "x": 1220,
+      "y": 986,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "single-third-L",
+      "type": "text",
+      "txt": "L",
+      "x": 1465,
+      "y": 1051,
+      "w": 72,
+      "h": 100,
+      "fontSize": 80,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "single-top-state",
+      "type": "text",
+      "txt": "k+3q",
+      "x": 1220,
+      "y": 655,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "single-top-L",
+      "type": "text",
+      "txt": "L",
+      "x": 1465,
+      "y": 720,
+      "w": 72,
+      "h": 100,
+      "fontSize": 80,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-bottom-state",
+      "type": "text",
+      "txt": "k",
+      "x": 2320,
+      "y": 1835,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-second-state",
+      "type": "text",
+      "txt": "k+q",
+      "x": 2320,
+      "y": 1307,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-second-L",
+      "type": "text",
+      "txt": "L",
+      "x": 2507,
+      "y": 1372,
+      "w": 72,
+      "h": 100,
+      "fontSize": 80,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-third-state",
+      "type": "text",
+      "txt": "k′−q",
+      "x": 2320,
+      "y": 982,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-third-L",
+      "type": "text",
+      "txt": "L",
+      "x": 2532,
+      "y": 1047,
+      "w": 72,
+      "h": 100,
+      "fontSize": 80,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": false,
+      "rotation": 0
+    },
+    {
+      "id": "exchange-top-state",
+      "type": "text",
+      "txt": "k′",
+      "x": 2488,
+      "y": 757,
+      "w": 420,
+      "h": 145,
+      "fontSize": 115,
+      "font": "Times New Roman",
+      "bold": false,
+      "italic": true,
+      "rotation": 0
+    }
+  ]
+}

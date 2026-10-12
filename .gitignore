@@ -1,0 +1,18 @@
+# Reproducible generated outputs; original tracked data/figures are retained.
+/results/
+/figures/appendix_e/
+/figures/appendix_f/
+/figures/fig2/
+/figures/fig3/
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.dylib
+*.o
+*.obj
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8 @@
+# Python >= 3.11; CPU calculations and all portable figure exporters.
+numpy>=1.26
+scipy>=1.12
+matplotlib>=3.8
+Pillow>=10
+threadpoolctl>=3.2
+# Optional: a CuPy build compatible with the host CUDA for Appendix F GPU runs.
+# Optional: PyMuPDF for appendix_e/plot_spectra.py --pdf-preview.
