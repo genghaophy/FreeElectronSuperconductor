@@ -170,7 +170,7 @@ def density_figure(cases, rmax, overlay, post_end=None, post_rmax=200):
         ax.yaxis.set_major_locator(MaxNLocator(4))
         ax.set_xlabel(r"$|\zeta|$ (nm)")
         if col == 0:
-            ax.set_ylabel("Time $t$ (ps)" if row == 0 else r"Time after exit $\tau$ (ps)")
+            ax.set_ylabel("Time $t$ (ps)" if row == 0 else r"Drift time $\tau$ (ps)")
         else:
             ax.tick_params(labelleft=False)
         if row == 0:
@@ -193,11 +193,11 @@ def density_figure(cases, rmax, overlay, post_end=None, post_rmax=200):
     cb.set_ticklabels([f"{value:.2g}" for value in ticks])
     cb.set_label(r"$P$ (nm$^{-1}$)", labelpad=5)
     cb.ax.tick_params(labelsize=10.5)
-    fig.text(.485, .975, r"Finite spatial mode, $T=500$ fs; explicit quantum photons", ha="center", va="top", fontsize=11.5)
-    name = "R1C5_g060_500fs_relative_density" + ("_with_post" if nrow == 2 else "")
+    name = "Fig_F1_500fs_gscan"
     return {"figure": name, "physical_size_in": list(size), "color_range_nm_inverse": [0, vmax],
             "color_mapping": "Common square-root mapping for every panel; no frame normalization or smoothing",
             "mean_overlay": overlay, "display_crop_checks": crops, "files": save(fig, name)}
+
 
 
 def choose_post_window(cases, post_end, tail_tolerance=1e-3):
@@ -228,40 +228,7 @@ def choose_post_window(cases, post_end, tail_tolerance=1e-3):
                     "per_case_required_extents": required}
 
 
-def moments_figure(cases, post_end=None):
-    nrow = 2 if post_end is not None else 1
-    size = (8.05, 2.85 if nrow == 1 else 5.2)
-    fig, axes = plt.subplots(nrow, 3, figsize=size, squeeze=False)
-    fig.subplots_adjust(left=.08, right=.975, bottom=.20 if nrow == 1 else .115,
-                        top=.73 if nrow == 1 else .85, wspace=.33, hspace=.6)
-    ylabels = [r"$\langle|\zeta|\rangle$ (nm)", r"$\mathrm{SD}(|\zeta|)$ (nm)",
-               r"$d\langle|\zeta|\rangle/dt$ (nm/ps)"]
-    for row in range(nrow):
-        begin, end = (0, 500) if row == 0 else (504, post_end)
-        for col, name in enumerate(OBSERVABLES):
-            ax = axes[row, col]
-            for case in cases:
-                mask = window_mask(case, begin, end)
-                t = case["time"][mask]
-                t = t / 1000 if row == 0 else (t - 504) / 1000
-                scale = 1000 if col == 2 else 1
-                ax.plot(t, case["rec"][name][mask] * scale, color=case["color"],
-                        ls=case["linestyle"], label=case["label"])
-            if col == 2:
-                ax.axhline(0, color="#808080", lw=.7, ls=":", zorder=0)
-            ax.set_xlim(0, (end - begin) / 1000)
-            ax.set_xlabel("Time $t$ (ps)" if row == 0 else r"Time after exit $\tau$ (ps)")
-            ax.set_ylabel(ylabels[col])
-            xmax = (end - begin) / 1000
-            ticks = MaxNLocator(4).tick_values(0, xmax)
-            ax.set_xticks(ticks[(ticks >= 0) & (ticks <= xmax + 1e-12)])
-            ax.yaxis.set_major_locator(MaxNLocator(5))
-            label(ax, "abcdef"[row * 3 + col], -.20)
-    handles, labels = axes[0, 0].get_legend_handles_labels()
-    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(.52, .977),
-               ncol=len(cases), frameon=False, columnspacing=1.0, handlelength=1.7, handletextpad=.4)
-    name = "R1C5_g060_500fs_relative_moments" + ("_with_post" if nrow == 2 else "")
-    return {"figure": name, "physical_size_in": list(size), "files": save(fig, name)}
+
 
 
 def interpolate(case, t, key):
@@ -341,9 +308,10 @@ def main():
         write_json(OUT / "plot_status.json", status)
         print(json.dumps(status, indent=2, ensure_ascii=False))
         return 0 if args.audit_only else 2
-    figures = [density_figure(cases, args.rmax_nm, not args.no_mean_overlay), moments_figure(cases)]
     common_final = min(float(case["time"][-1]) for case in cases)
-    post_end = min(common_final, 1504.0) if common_final >= 504 + 5 else None
+    post_end = min(common_final, 1504.0)
+    if post_end < 1504.0 - 1e-8:
+        raise ValueError("All four cases must cover one complete picosecond after t=504 fs")
     post_range_audit = None
     if post_end is not None:
         automatic_range, post_range_audit = choose_post_window(cases, post_end)
@@ -352,8 +320,7 @@ def main():
         post_range_audit["used_range_nm"] = args.post_rmax_nm
         post_range_audit["user_override"] = args.post_rmax_nm != automatic_range
     if post_end is not None:
-        figures += [density_figure(cases, args.rmax_nm, not args.no_mean_overlay, post_end, args.post_rmax_nm),
-                    moments_figure(cases, post_end)]
+        figures = [density_figure(cases, args.rmax_nm, not args.no_mean_overlay, post_end, args.post_rmax_nm)]
     table = produce_table(cases, post_end)
     diagnostics = []
     for case in cases:

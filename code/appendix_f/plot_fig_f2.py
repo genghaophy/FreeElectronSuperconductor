@@ -1,4 +1,6 @@
-"""Plot measured relative densities from completed, unchanged simulation files.
+"""Plot the verified 2-ps comparison supporting the Appendix F discussion.
+
+This supplementary comparison is not a numbered figure in the current manuscript.
 
 Controls use identical absolute elapsed times. The off case is the exact
 photon-vacuum invariant sector of the same full Hamiltonian. Finite and

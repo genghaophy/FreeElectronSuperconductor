@@ -2,7 +2,8 @@
 
 Calculation and figure code for the revised manuscript
 [Light-induced Pairing Instability of Ultrafast Electron Beams with Space Charge Interactions](https://arxiv.org/abs/2507.00869).
-This code release was reconciled with the final working revision on 12 October 2026.
+This code release was reconciled with the current V5 manuscript and its
+verified figure sources on 16 October 2026.
 
 Only the final calculation and plotting implementations are kept in `code/`.
 Superseded scripts, exploratory scans, notebooks, document-editing programs,
@@ -16,7 +17,13 @@ remains available in Git history.
 | Fig. 2(a,b) | [`code/fig2`](code/fig2/README.md) | Final momentum-labeled schematic and unchanged saved pairing-potential array |
 | Fig. 3(a–g) | [`code/fig3`](code/fig3/README.md) | Odd-relative-orbital electronic dynamics; screening `kappa = 0.1 nm^-1`; optical potential `-2*g^2/delta0*cos(q_L*zeta)` |
 | Figs. E1/E2 | [`code/appendix_e`](code/appendix_e/README.md) | Explicit-photon relative-coordinate eigenproblem and periodic background spectrum |
-| Figs. F1/F2 | [`code/appendix_f`](code/appendix_f/README.md) | Explicit joint electron–photon dynamics with finite, maintained, and zero coupling |
+| Fig. F1 and the 2-ps results discussed in Appendix F | [`code/appendix_f`](code/appendix_f/README.md) | Explicit joint electron–photon dynamics with finite, maintained, and zero coupling |
+
+Current figures use Crossover titles in Fig. 3(d,f), centered E1/E2 zooms
+with wavelength ticks and the legend State 3, State 2, State 1, Others, and
+Drift time tau in F1 without a whole-figure title. The current manuscript
+no longer includes Fig. F2; its verified 2-ps calculation and comparison
+plot remain available to reproduce the Appendix F text.
 
 The Appendix E1 benchmark retains its own screening `kappa = 0.01 nm^-1`;
 it shares the optical parameters of Fig. 3c, not every parameter. E2 uses
@@ -76,9 +83,11 @@ published code/configuration file. Each module's `source_map.json` identifies
 the final source used during revision and the portability changes. Source
 locations are provenance labels, not runtime dependencies.
 
-The release was checked with small algebraic self-tests, CLI/import checks,
-and redraws from existing results. Fig. 3 and Figs. E1/E2/F1/F2 reproduce the
-final source PNGs pixel for pixel in the validation environment. The portable
+The numerical solvers and parameters retain their previously verified
+implementations. The current plotting code is checked against verified
+sources and E1/E2/F1 are redrawn from completed results. Exact source hashes
+and validation records are in `SOURCE_MANIFEST.json`. Local audit scripts,
+previews, logs and intermediate code are excluded from the publication. The portable
 Fig. 2 exporter retains the final geometry, momentum labels and saved physical
 array; it simplifies only the pale arrow gradients. Packaging checks add no
 new physical results or production convergence claims.

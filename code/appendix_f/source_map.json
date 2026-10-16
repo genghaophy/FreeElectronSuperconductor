@@ -1,5 +1,5 @@
 {
-  "scope": "Final Appendix F1 and F2 code only; no data copied",
+  "scope": "Current Fig. F1 and verified 2-ps results discussed in Appendix F; no numerical arrays or intermediate code copied",
   "files": [
     {
       "file": "joint_solver.py",
@@ -73,17 +73,25 @@
     },
     {
       "file": "plot_fig_f1.py",
-      "source": "revision_calculations_20261011_R1C5_g060_500fs/src/plot_g060_comparison.py",
-      "source_sha256": "d578f23a8c0a99bd1beeb63b098e8e0e585b612e10610e50d079f7f3fb693169",
-      "adaptation": "Approved F1 panel geometry, curves, binning, diagnostics and display-window selection retained. Direct result_io inputs replace staged baseline; CLI output and data roots, packaged common style.",
-      "release_sha256": "1ea3ca81a7f7548e8089e671815034d1e13ea3b2d613724cd8234acc66118b35"
+      "source": "revision_figures_20261016_final/appendix_f/src/plot_500fs_gscan.py",
+      "source_sha256": "8381683f31e27335a31ff3c0263e510d2d6f494a92390d60f1d0ddf33af0b91d",
+      "adaptation": "Final verified density_figure retained AST-identically. Portable result_io and CLI retained. Export only the complete four-case two-row Fig_F1_500fs_gscan with 1 ps post-exit coverage; no trial figures or private baseline paths.",
+      "release_sha256": "0ac04917a2625960aca010ef70154c1c9c7cce4ab8165e45ca41c6b28e2309f9"
     },
     {
       "file": "plot_fig_f2.py",
       "source": "revision_figures_20261011_R1C5_comparison/src/plot_comparison.py",
       "source_sha256": "000bdc58a92be8ff5b15998deac7c948ba976ea6e2e86a70030d39f37dfe4096",
-      "adaptation": "Preserved final F2 six-panel density and moment plotting. Direct completed per-case reports replace unpublished bundle/summary/manifest; removed earlier 5-fs and 500-fs refinement audit unrelated to final F2; CLI data/output roots and packaged common style.",
-      "release_sha256": "6b9a6a65f6a9d0f63d34572bcde1553778831d77ebd3bab2179d2f5fffaf4b45"
+      "adaptation": "Preserved final F2 six-panel density and moment plotting. Direct completed per-case reports replace unpublished bundle/summary/manifest; removed earlier 5-fs and 500-fs refinement audit unrelated to final F2; CLI data/output roots and packaged common style. Retained as a verified supplementary 2-ps comparison supporting the current text; no longer numbered Fig. F2.",
+      "release_sha256": "c61e9b6506ed04b83a323ee18a0f6e952e2fe7da7bce495f093d5a5d73856f1a"
     }
-  ]
+  ],
+  "validation": {
+    "date": "2026-10-16",
+    "plot_cli_help": "PASS from a different working directory",
+    "current_density_figure_AST_identical": true,
+    "F1_PNG_pixel_identical_to_current_manuscript_figure": true,
+    "data_loading_and_probability_binning_unchanged": true,
+    "new_production_propagation": false
+  }
 }

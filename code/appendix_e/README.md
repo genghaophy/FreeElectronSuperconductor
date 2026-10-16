@@ -64,6 +64,10 @@ Bézard et al., ACS Nano 18, 10417–10426 (2024),
 [doi:10.1021/acsnano.3c11211](https://doi.org/10.1021/acsnano.3c11211).
 The local coupling is not a directly measured cavity parameter.
 
+The 16 October 2026 plot uses centered local zooms with connecting lines,
+wavelength ticks (lambda for E1 and lambda-prime for E2), and the legend
+ordered State 3, State 2, State 1, Others. Coordinates and densities are unchanged.
+
 The final plot highlights three selected, checked localized states. Gray
 curves are other computed finite-box states, not a classification of all
 other states as unbound. The background marks represent numerically narrow

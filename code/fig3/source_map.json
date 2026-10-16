@@ -34,33 +34,36 @@
     "plot.py": {
       "source": "revision_calculations_20261009_triplet_fig3_kappa01/src/plot_fig3_all_panels.py",
       "source_sha256": "99bc1c6084e9414ca8791004ee4e0fe2d511fff6f73c209560837355c568499f",
-      "release_sha256": "2b06ac4dedf2989b36f3f90e23cf17c2df5f88cba299e43528d516e7d4b76f7d",
-      "adaptation": "Final main-figure drawing, density reconstruction and small self-tests retained. Add direct compact-input CLI so the final plot no longer depends on archived replot manifests. Repository-relative output and common-style path; preserve explicit approved figure settings, no physics changes."
+      "release_sha256": "1dba6cffa348adaac71d1990b16a542b33ea2183ccdf7d1a0dfa2b7a42742983",
+      "adaptation": "Final main-figure drawing, density reconstruction and small self-tests retained. Add direct compact-input CLI so the final plot no longer depends on archived replot manifests. Repository-relative output and common-style path; preserve explicit approved figure settings, no physics changes. Synchronize only titles (d,f) to Crossover, as approved for the current figure.",
+      "label_update_source": {
+        "source": "reportV2/ForSubmit/minimal_revision_20261012/update_figure_labels.py",
+        "sha256": "54b796dc5e1c25e1687b80e65586357a79919cf57a0509a456da008a69f97f47"
+      }
     }
   },
   "manuscript_display": {
-    "embedded_sha256": "400e42456c2169a11a0ed18d074cbb7826db7aaafcc066a5914223eefe38d0ff",
-    "embedded_pixels": [
-      1063,
-      1417
-    ],
-    "embedded_dpi": 150,
-    "origin": "User Manuscript_revised_V2.docx retained by merge; lower-resolution Office PNG.",
-    "final_scientific_source_sha256": "5ae0ef7c357c51be44f7fadc3415b1359a8547968c655a3219a9867971b37cea",
-    "final_scientific_source_pixels": [
-      4251,
-      5669
-    ],
-    "visual_comparison": "All a-g panels, potential coefficient, density ridges and ordered-position curves match on direct inspection; PNG encodings and resolution differ."
+    "current_figure_source": "reportV5/Final_Figures/Fig3.png",
+    "current_figure_sha256": "30e8795abcd841e1cbc8687eb41dc7a2687045a4b0ad2e09aae50d9e5eaa9717",
+    "label_update": "Crossover in panels d/f",
+    "original_numerical_results_unchanged": true
   },
   "large_calculations_run_during_release": false,
   "validation": {
-    "cli_help": "PASS for run.py and plot.py",
-    "odd_numpy_independent_test": "PASS; maximum sparse-exponential L2 error 4.60e-15",
-    "density_reconstruction_test": "PASS; electron-number integral error 4.44e-16",
-    "canvas_test": "PASS; text within final main and panel canvases",
-    "saved_data_redraw": "PASS; same-environment 150-dpi PNG pixel-identical to unchanged original final plot source (mean absolute difference 0)",
-    "native_source": "Unchanged; no C++ compiler available on this Windows host, so release did not recompile the native library",
-    "new_physical_propagation": false
+    "date": "2026-10-16",
+    "plot_cli_help": "PASS from a different working directory",
+    "all_function_AST_unchanged": true,
+    "only_plotting_constant_changes": "d/f titles Critical point -> Crossover",
+    "compact_saved_data_redraw": "PASS; no propagation or convolution rerun",
+    "new_physical_propagation": false,
+    "previous_release_validation": {
+      "cli_help": "PASS for run.py and plot.py",
+      "odd_numpy_independent_test": "PASS; maximum sparse-exponential L2 error 4.60e-15",
+      "density_reconstruction_test": "PASS; electron-number integral error 4.44e-16",
+      "canvas_test": "PASS; text within final main and panel canvases",
+      "saved_data_redraw": "PASS; same-environment 150-dpi PNG pixel-identical to unchanged original final plot source (mean absolute difference 0)",
+      "native_source": "Unchanged; no C++ compiler available on this Windows host, so release did not recompile the native library",
+      "new_physical_propagation": false
+    }
   }
 }

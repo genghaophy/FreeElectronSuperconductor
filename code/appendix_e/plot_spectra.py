@@ -14,6 +14,7 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+from matplotlib.patches import Rectangle, ConnectionPatch
 from matplotlib.ticker import MaxNLocator
 import numpy as np
 
@@ -142,27 +143,45 @@ def plot_case(name, source, zoom_limit, energy_limits, helper, outdir, pdf_previ
         # The empty upper part holds a zoom without concealing any full-domain
         # curve, including peaks at the outer boundary.
         density_ax.set(xlim=(0, box['length_nm']), ylim=(0, 2.4*global_max),
-                       xlabel=r'Absolute relative coordinate $|\zeta|$ (nm)',
+                       xlabel=r'Absolute relative coordinate $|\zeta|$',
                        ylabel=r'Probability density (nm$^{-1}$)',
                        title='Relative-coordinate distributions')
+        period_symbol = r'\lambda' if name == 'E1' else r"\lambda^{\prime}"
         density_ax.set_xticks([0, box['length_nm']/2, box['length_nm']],
-                             ['0', f"{box['length_nm']/2:.0f}", f"{box['length_nm']:.0f}"])
+                             ['0', f'${period_symbol}$', f'$2{period_symbol}$'])
         full_ticks = MaxNLocator(nbins=4).tick_values(0, 2.4*global_max)
         density_ax.set_yticks(full_ticks[(full_ticks >= 0) & (full_ticks <= 2.4*global_max)])
-        handles = [Line2D([], [], color='.68', lw=.85)] + [Line2D([], [], color=c, lw=1.1) for c in COLORS]
-        density_ax.legend(handles, ['Other computed\nstates', 'State 1', 'State 2', 'State 3'],
+        handles = [Line2D([], [], color=c, lw=1.1) for c in reversed(COLORS)] + [Line2D([], [], color='.68', lw=.85)]
+        density_ax.legend(handles, ['State 3', 'State 2', 'State 1', 'Others'],
                           loc='upper left', frameon=False, handlelength=1.1,
                           handletextpad=.4, labelspacing=.20, borderaxespad=.45)
-        inset = density_ax.inset_axes([.49, .60, .49, .30])
+        inset_bounds = [.39, .46, .49, .30]
+        inset = density_ax.inset_axes(inset_bounds)
         draw_densities(inset, zoom_limit)
         local_max = max(float(s['density'][r <= zoom_limit].max()) for s in states)
         inset.set(xlim=(0, zoom_limit), ylim=(0, local_max*1.12), title='Local zoom')
         inset.set_xlabel(r'$|\zeta|$ (nm)', fontsize=8, labelpad=1)
-        inset.set_xticks([0, zoom_limit/2, zoom_limit])
+        inset.set_xticks([zoom_limit/4, zoom_limit/2, 3*zoom_limit/4])
         inset.tick_params(labelsize=7.5, length=2, pad=1.5)
         inset.set_title('Local zoom', fontsize=8, pad=2)
         zoom_ticks = MaxNLocator(nbins=2).tick_values(0, local_max*1.12)
         inset.set_yticks(zoom_ticks[(zoom_ticks >= 0) & (zoom_ticks <= local_max*1.12)])
+        # Mark the exact data window and join its outer corners to the inset.
+        # Draw both connectors behind the densities, as in a standard zoom
+        # construction, and retain the original numerical axes in the inset.
+        zoom_ymax = float(inset.get_ylim()[1])
+        zoom_box = Rectangle((0, 0), zoom_limit, zoom_ymax, fill=False,
+                             edgecolor='.40', linewidth=.65,
+                             linestyle='-', zorder=3)
+        density_ax.add_patch(zoom_box)
+        for source_corner, inset_corner in [((0, zoom_ymax), (0, 1)),
+                                            ((zoom_limit, 0), (1, 0))]:
+            connector = ConnectionPatch(
+                xyA=source_corner, coordsA=density_ax.transData,
+                xyB=inset_corner, coordsB=inset.transAxes,
+                arrowstyle='-', linewidth=.55, color='.50',
+                shrinkA=0, shrinkB=0, clip_on=False, zorder=.5)
+            density_ax.add_artist(connector)
         # Inset labels extend below the inset but remain above all full-domain
         # probability peaks; this is checked at the actual canvas resolution.
         fig.canvas.draw()
@@ -201,6 +220,16 @@ def plot_case(name, source, zoom_limit, energy_limits, helper, outdir, pdf_previ
         'gray_state_meaning': 'Other computed finite-box eigenstates; neither classified uniformly as extended nor as unbound.',
         'deduplication': 'Energy difference <1e-9 eV and normalized density L1 difference <1e-6; ambiguity causes assertion failure.',
         'complete_spectrum_enumerated': False, 'full_box_length_nm': box['length_nm'],
+        'zoom_indicator': {'source_data_bounds': [0, zoom_limit, 0, zoom_ymax],
+                           'inset_axes_bounds': inset_bounds,
+                           'style': 'thin neutral solid rectangle with two outer corner connector lines; no arrows',
+                           'connectors': ['source upper left to inset upper left', 'source lower right to inset lower right'],
+                           'connector_zorder': .5},
+        'legend_top_to_bottom': ['State 3', 'State 2', 'State 1', 'Others'],
+        'main_x_tick_labels': ['0', 'lambda', '2lambda'] if name == 'E1' else ['0', 'lambda_prime', '2lambda_prime'],
+        'period_nm': box['length_nm']/2,
+        'inset_x_ticks_nm': [zoom_limit/4, zoom_limit/2, 3*zoom_limit/4],
+        'main_x_coordinates_nm_unchanged': True,
         'local_zoom_limit_nm': zoom_limit, 'density_transform': 'No rescaling, renormalization, smoothing or interpolation. Same unit-integral densities in main axis and zoom.',
         'energy_reference_eV': reference, 'energy_limits_meV': energy_limits,
         'all_computed_eigenenergies_within_displayed_window': True,
@@ -217,6 +246,7 @@ def plot_case(name, source, zoom_limit, energy_limits, helper, outdir, pdf_previ
     stem.with_suffix('.manifest.json').write_text(json.dumps(manifest, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     print(json.dumps({'case': name, 'unique_states': len(states), 'gray_states': len(others), 'png': str(stem.with_suffix('.png'))}))
     return manifest
+
 
 
 def main():

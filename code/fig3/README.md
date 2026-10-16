@@ -34,3 +34,6 @@ python code/fig3/plot.py --input /path/to/fig3_triplet_all_dx0125_marginals.npz 
 ```
 
 The compact inputs are not distributed in this code-only update. `source_map.json` records the exact original sources and the portability edits. The manuscript embeds the user V2's 150-dpi Office PNG; the approved source export is 600 dpi, so their binary hashes differ despite matching panel content. The Appendix E1 benchmark retains its separately declared screening κ = 0.01 nm⁻¹ and must not be relabeled as this Fig. 3 calculation.
+
+Panels (d,f) use the current manuscript title "Crossover". Only these titles
+changed; numerical data, coordinates and density reconstruction are unchanged.

@@ -37,8 +37,8 @@ EXPECTED = {
 }
 TITLES = {
     "b": "Coulomb repulsion", "c": "Short-range attraction",
-    "d": "Critical point", "e": "Long-range repulsion",
-    "f": "Critical point", "g": "Long-range attraction",
+    "d": "Crossover", "e": "Long-range repulsion",
+    "f": "Crossover", "g": "Long-range attraction",
 }
 # Original y = amp*n + index/ttrans. With 91 fs between stored frames,
 # multiplication by ttrans*0.091 converts the complete ordinate to ps.

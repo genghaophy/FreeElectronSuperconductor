@@ -40,12 +40,12 @@
     "plot_spectra.py": {
       "sources": [
         {
-          "workspace_relative_path": "revision_figures_20261010_appendix_e_all_states/src/plot_all_computed_states.py",
-          "sha256": "ff6af487d1a055200dd4f94041c4de35d5408aee12819cbae4905456beec24f7"
+          "workspace_relative_path": "revision_figures_20261016_legend_order/src/plot_appendix_e_zoom.py",
+          "sha256": "4db5d7fc809395f661545555bd70ae8c86564d135288c09e1b5c42d4e03fa9e5"
         }
       ],
-      "adaptation": "CLI inputs/output paths and shared repository style path; PDF-preview dependency made optional. Same final geometry, density normalization, target-state selection and deduplication.",
-      "release_sha256": "d0eb67b8b580e889f45309b625bcce706304b022fb3350d210bb5d4ba5164d48"
+      "adaptation": "Final verified plot_case retained AST-identically: centered zoom, connectors, wavelength ticks and reversed legend. Public repository-relative paths and CLI retained; no input-data or eigensolver changes.",
+      "release_sha256": "09e4e08a6e461ef193458bb6b9690bf09cbba8a443aae89fb4d4b97bf36a1255"
     },
     "configs/e1_cases.json": {
       "sources": [
@@ -95,17 +95,25 @@
     }
   },
   "validation": {
-    "date": "2026-10-12",
-    "python": "3.13.5",
-    "numpy": "2.1.3",
-    "scipy": "1.15.3",
-    "matplotlib": "3.10.0",
-    "all_four_cli_help": "PASS",
-    "small_matrix_and_E2_calibration_kernel_self_test": "PASS",
-    "solver_physics_functions_AST_identical": true,
-    "existing_final_E1_PNG_pixel_identical": true,
-    "existing_final_E2_PNG_pixel_identical": true,
+    "date": "2026-10-16",
+    "plot_cli_help": "PASS from a different working directory",
+    "load_states_AST_unchanged": true,
+    "current_plot_case_AST_identical": true,
+    "E1_E2_PNG_pixel_identical_to_current_manuscript_figures": true,
     "new_production_eigensolves": false,
-    "data_copied_into_release": false
+    "previous_release_validation": {
+      "date": "2026-10-12",
+      "python": "3.13.5",
+      "numpy": "2.1.3",
+      "scipy": "1.15.3",
+      "matplotlib": "3.10.0",
+      "all_four_cli_help": "PASS",
+      "small_matrix_and_E2_calibration_kernel_self_test": "PASS",
+      "solver_physics_functions_AST_identical": true,
+      "existing_final_E1_PNG_pixel_identical": true,
+      "existing_final_E2_PNG_pixel_identical": true,
+      "new_production_eigensolves": false,
+      "data_copied_into_release": false
+    }
   }
 }

@@ -1,13 +1,13 @@
 {
-  "schema": "final_revision_code_release_v1",
-  "release_date": "2026-10-12",
-  "manuscript_source_label": "Manuscript_V2_最小修改_整词标红.docx",
-  "manuscript_sha256": "4082c27caebfd07011f3da4a8a13a646e9d7fa6367c87006ffad9cd0cbd594ad",
+  "schema": "final_revision_code_release_v2",
+  "release_date": "2026-10-16",
+  "manuscript_source_label": "reportV5/Manuscript_polished_图件更新_20261016.docx",
+  "manuscript_sha256": "09f7abf46761b714485d9e72659fb4ec09372d4cbf7a7aeecccc02dc3c968c80",
   "scope": [
     "Fig. 2",
     "Fig. 3",
     "Appendix E, Figs. E1/E2",
-    "Appendix F, Figs. F1/F2"
+    "Appendix F, Fig. F1 and verified 2-ps text results"
   ],
   "data_policy": "Existing original-release data and figures unchanged; no new numerical arrays uploaded.",
   "files": [
@@ -28,13 +28,13 @@
     },
     {
       "path": "code/appendix_e/plot_spectra.py",
-      "sha256": "d0eb67b8b580e889f45309b625bcce706304b022fb3350d210bb5d4ba5164d48",
-      "bytes": 14577
+      "sha256": "09e4e08a6e461ef193458bb6b9690bf09cbba8a443aae89fb4d4b97bf36a1255",
+      "bytes": 16517
     },
     {
       "path": "code/appendix_e/README.md",
-      "sha256": "96516a717a7a3810d06d48898ba85a3d4b7654a1dd412ef93ec33669d08eb4b3",
-      "bytes": 4402
+      "sha256": "600e26f930653613594333625d8896290aa33c4b46c1c0091030ebb3964cedc9",
+      "bytes": 4634
     },
     {
       "path": "code/appendix_e/run_fig_e1.py",
@@ -53,8 +53,8 @@
     },
     {
       "path": "code/appendix_e/source_map.json",
-      "sha256": "a7608c3db77c972eb94dc65f034ab3339923325ed09bfb66806b638f30091735",
-      "bytes": 5973
+      "sha256": "ff3d2b6ae0d7fa208f5d6890077498440437afb2d5d489287a195d0220559ca5",
+      "bytes": 6334
     },
     {
       "path": "code/appendix_f/configs/Fig3c_finite_T2000fs_ph48.json",
@@ -98,18 +98,18 @@
     },
     {
       "path": "code/appendix_f/plot_fig_f1.py",
-      "sha256": "1ea3ca81a7f7548e8089e671815034d1e13ea3b2d613724cd8234acc66118b35",
-      "bytes": 22194
+      "sha256": "0ac04917a2625960aca010ef70154c1c9c7cce4ab8165e45ca41c6b28e2309f9",
+      "bytes": 19934
     },
     {
       "path": "code/appendix_f/plot_fig_f2.py",
-      "sha256": "6b9a6a65f6a9d0f63d34572bcde1553778831d77ebd3bab2179d2f5fffaf4b45",
-      "bytes": 10954
+      "sha256": "c61e9b6506ed04b83a323ee18a0f6e952e2fe7da7bce495f093d5a5d73856f1a",
+      "bytes": 11032
     },
     {
       "path": "code/appendix_f/README.md",
-      "sha256": "50f227f1ec0bc3b907455a6f9250fe4a820e2135800ca7f41f17aeaa72a2387b",
-      "bytes": 3464
+      "sha256": "d3c9a0246bb8c52c1ad0e1ef39d514f1278ef9c13cb4b68c447ae6cb14b832ba",
+      "bytes": 3878
     },
     {
       "path": "code/appendix_f/result_io.py",
@@ -123,8 +123,8 @@
     },
     {
       "path": "code/appendix_f/source_map.json",
-      "sha256": "96ed74044391b920f90bcf445ddc6af89a53e781bda849d005c6b819ee30d32e",
-      "bytes": 6281
+      "sha256": "fb0553d075ab359faaa43c67e61b5aaecb0b09ee370f0c2e076824ff3ab502e1",
+      "bytes": 6809
     },
     {
       "path": "code/common/aps_figure_style.py",
@@ -178,13 +178,13 @@
     },
     {
       "path": "code/fig3/plot.py",
-      "sha256": "2b06ac4dedf2989b36f3f90e23cf17c2df5f88cba299e43528d516e7d4b76f7d",
-      "bytes": 42418
+      "sha256": "1dba6cffa348adaac71d1990b16a542b33ea2183ccdf7d1a0dfa2b7a42742983",
+      "bytes": 42408
     },
     {
       "path": "code/fig3/README.md",
-      "sha256": "da99dbb58be7870c6062276c134ca6bf1f27bbfa259d623525ca7ea6caf00488",
-      "bytes": 2643
+      "sha256": "8feafba28f09c87ef478d2b99bfce77f3c2a094883a7cf15391339ae05ccf83a",
+      "bytes": 2800
     },
     {
       "path": "code/fig3/run.py",
@@ -193,14 +193,14 @@
     },
     {
       "path": "code/fig3/source_map.json",
-      "sha256": "b63c98e52a5c315091af6c6181b88311889a7dd4258b5fffcd1b4c235bf189c0",
-      "bytes": 4321
+      "sha256": "ee94fce5145b46b14bd2ea58cc28bc38274a716a507b6d74b640a454db108ba1",
+      "bytes": 4639
     }
   ],
   "root_files": [
     {
       "path": "README.md",
-      "sha256": "632ff51815432dd6ae21825963d06dd93de7bad0a34863cbbcc34aa2e44b2c84"
+      "sha256": "581019888def9060921d9161388c2808324c91f92f14d266370c4010c3595421"
     },
     {
       "path": "requirements.txt",
@@ -216,11 +216,67 @@
     }
   ],
   "validation": {
-    "python_syntax_and_json": "passed",
-    "entry_point_help": "passed",
-    "small_cpu_algebra_checks": "passed; no new production calculation",
-    "fig3_and_e1_e2_f1_f2_redraws": "pixel-identical to final source PNGs in the validation environment",
-    "fig2": "latest momentum-label geometry exact; saved potential unchanged; portable exporter visually checked",
-    "native_fig3_operator": "source retained unchanged; native recompilation not tested on this Windows host"
-  }
+    "date": "2026-10-16",
+    "python_syntax_and_json": "PASS",
+    "modified_plotting_cli_help": "PASS from a different working directory",
+    "current_final_E_plot_case_AST_identical": true,
+    "current_final_F1_density_figure_AST_identical": true,
+    "current_figure_redraws": [
+      {
+        "figure": "E1",
+        "pixel_size": [
+          3779,
+          2078
+        ],
+        "pixel_identical_to_current_manuscript_figure": true,
+        "difference_bbox": null,
+        "png_sha256": "2de8162b6ba84da7027b6eba493bf8b74644dd25a140648a1fa0ce42b67b0b27",
+        "approved_png_sha256": "2de8162b6ba84da7027b6eba493bf8b74644dd25a140648a1fa0ce42b67b0b27"
+      },
+      {
+        "figure": "E2",
+        "pixel_size": [
+          3779,
+          2078
+        ],
+        "pixel_identical_to_current_manuscript_figure": true,
+        "difference_bbox": null,
+        "png_sha256": "8388c9f44e6d1e2c5d5bfaef8380ad57f8c5c9e36e2f3f4a0d827df0ad3e67af",
+        "approved_png_sha256": "8388c9f44e6d1e2c5d5bfaef8380ad57f8c5c9e36e2f3f4a0d827df0ad3e67af"
+      },
+      {
+        "figure": "F1",
+        "pixel_size": [
+          2415,
+          1485
+        ],
+        "pixel_identical_to_current_manuscript_figure": true,
+        "difference_bbox": null,
+        "png_sha256": "e750afcbd3689d44f229c9a534aeab63fac49e59d1227bb3144f1989f2ecbbba",
+        "approved_png_sha256": "e750afcbd3689d44f229c9a534aeab63fac49e59d1227bb3144f1989f2ecbbba"
+      }
+    ],
+    "fig3": "Crossover titles synchronized; all function AST unchanged; existing compact results redrawn",
+    "numerical_solvers_and_parameters_unchanged": true,
+    "original_public_data_and_figures_unchanged": true,
+    "intermediate_test_code_included": false,
+    "new_production_calculation": false
+  },
+  "figure_source_manifest": {
+    "source": "reportV5/Final_Figures/manifest.json",
+    "sha256": "21190d101dbff90e55952568ca56d30020a6fc9360c3032beb904c3d063bc540"
+  },
+  "previous_release": {
+    "date": "2026-10-12",
+    "commit": "067dfa669fd3cd6d922012f06bb79a5ad4d89cfa",
+    "numerical_validation": {
+      "python_syntax_and_json": "passed",
+      "entry_point_help": "passed",
+      "small_cpu_algebra_checks": "passed; no new production calculation",
+      "fig3_and_e1_e2_f1_f2_redraws": "pixel-identical to final source PNGs in the validation environment",
+      "fig2": "latest momentum-label geometry exact; saved potential unchanged; portable exporter visually checked",
+      "native_fig3_operator": "source retained unchanged; native recompilation not tested on this Windows host"
+    }
+  },
+  "publication_scope": "Final scientific implementations, input configurations, README files and provenance only. Local audit scripts, previews, logs, production arrays and intermediate program versions excluded."
 }
